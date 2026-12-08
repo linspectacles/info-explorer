@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "linspectacles-info-explorer",
+  "name": "Info Explorer",
+  "version": "0.0.3",
+  "author": "brunonlinespace",
+  "editor": "brunonlinespace",
+  "publisher": "brunonlinespace",
+  "organization_id": "linspectacles",
+  "organization_url": "https://github.com/linspectacles/",
+  "repository": "https://github.com/linspectacles/info-explorer",
+  "order": 311,
+  "entrypoint": "info_explorer/applet.py",
+  "factory": "create_applet",
+  "standalone": "standalone.py",
+  "description": "Discover, search and read locally installed GNU Info manuals and nodes, offline.",
+  "platforms": [
+    "linux"
+  ],
+  "read_only": true
+}
